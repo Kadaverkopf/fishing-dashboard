@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/merriweather';
 
 @theme {
 	--color-1: #0d1321;
@@ -6,4 +7,7 @@
 	--color-3: #3e5c76;
 	--color-4: #748cab;
 	--color-5: #f0ebd8;
+
+	--font-serif: 'Merriweather Variable', serif;
+	--default-font-family: var(--font-serif);
 }
