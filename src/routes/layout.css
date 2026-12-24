@@ -2,12 +2,23 @@
 @import '@fontsource-variable/merriweather';
 
 @theme {
-	--color-1: #0d1321;
-	--color-2: #1d2d44;
-	--color-3: #3e5c76;
-	--color-4: #748cab;
-	--color-5: #f0ebd8;
+	--color-bg: #131412;
+	--color-surface: #1d1f1b;
+	--color-line: #353832;
+	--color-chart: #676c61;
+	--color-muted: #a8aca3;
+	--color-text: #f4f5f1;
+	--color-accent: #19e3c2;
+	--color-on-accent: #021612;
 
 	--font-serif: 'Merriweather Variable', serif;
 	--default-font-family: var(--font-serif);
+}
+
+@layer base {
+	html {
+		color-scheme: dark;
+		background-color: var(--color-bg);
+		color: var(--color-text);
+	}
 }
