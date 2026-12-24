@@ -1,17 +1,17 @@
 <script lang="ts">
-import type { HTMLButtonAttributes } from "svelte/elements";
+	import type { HTMLButtonAttributes } from 'svelte/elements';
 
-const variants = {
-    primary: "bg-4 text-5 rounded px-4 py-2",
-    secondary: "bg-3 text-5 rounded px-4 py-2"
-}
+	const variants = {
+		primary: 'bg-accent text-on-accent rounded px-4 py-2',
+		secondary: 'bg-surface text-text rounded px-4 py-2 outline outline-line'
+	};
 
-type Props = Omit<HTMLButtonAttributes, "class"> & {
-    text: string;
-    variant: keyof typeof variants;
-};
+	type Props = Omit<HTMLButtonAttributes, 'class'> & {
+		text: string;
+		variant: keyof typeof variants;
+	};
 
-let { text, variant, ...rest }: Props = $props();
+	let { text, variant, ...rest }: Props = $props();
 </script>
 
-<button {...rest} class={variants[variant]}>{text}</button> 
+<button {...rest} class={variants[variant]}>{text}</button>
