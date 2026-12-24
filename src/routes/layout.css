@@ -1,5 +1,5 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/merriweather';
+@import '@fontsource-variable/figtree';
 
 @theme {
 	--color-bg: #131412;
@@ -11,8 +11,8 @@
 	--color-accent: #19e3c2;
 	--color-on-accent: #021612;
 
-	--font-serif: 'Merriweather Variable', serif;
-	--default-font-family: var(--font-serif);
+	--font-sans: 'Figtree Variable', sans-serif;
+
 }
 
 @layer base {
