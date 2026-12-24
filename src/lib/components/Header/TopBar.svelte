@@ -10,13 +10,18 @@
 			section: '/stats/catches',
 			label: 'Catches'
 		},
-		{ href: resolve('/stats/spots'), section: '/stats/spots', label: 'Spots' },
+		{
+			href: resolve('/stats/spots'),
+			section: '/stats/spots',
+			label: 'Spots'
+		},
 		{ href: resolve('/groups'), section: '/groups', label: 'Groups' }
 	];
 </script>
 
 <div
-	class="mx-auto flex max-w-screen items-center gap-8 bg-surface px-4 py-3 text-text"
+	class="mx-auto flex max-w-screen items-center gap-8 bg-surface px-4 py-3
+		text-text"
 >
 	<a href={resolve('/')}>
 		<img src={logoDark} alt="HomePage" class="h-16 w-auto" />
@@ -28,7 +33,9 @@
 					<a
 						{href}
 						aria-current={page.route.id?.startsWith(section) || undefined}
-						class="border-b-2 border-transparent py-1 text-muted transition-colors hover:text-text aria-[current]:border-accent aria-[current]:text-text"
+						class="border-b-2 border-transparent py-1 text-muted
+							transition-colors hover:text-text aria-[current]:border-accent
+							aria-[current]:text-text"
 					>
 						{label}
 					</a>
