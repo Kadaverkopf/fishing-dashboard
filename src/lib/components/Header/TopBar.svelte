@@ -1,6 +1,7 @@
 <script lang="ts">
-	import logoDark from '#lib/assets/logo-dark.svg';
 	import { resolve } from '$app/paths';
+	import logoDark from '#lib/assets/logo-dark.svg';
+	import Button from '../Core/Button.svelte';
 
 	const links = [
 		{ href: resolve('/stats'), label: 'Stats' },
@@ -21,4 +22,8 @@
 			{/each}
 		</ul>
 	</nav>
+	<div>
+		<Button variant="primary" text="Add Catch"/>
+		<Button variant="secondary" text="Start Fishing Trip"/>
+	</div>
 </div>
