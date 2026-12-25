@@ -1,6 +1,6 @@
 {
-  "id": "cdd991b2-dd31-44a2-985c-ba3a70abab71",
-  "prevId": "39810db3-3001-4e64-b956-81b3af99dfa6",
+  "id": "9adfec76-73c8-4149-bdc4-ade49af3d9c8",
+  "prevId": "9e735a96-3335-4cd9-a4c1-d0a726f31f95",
   "version": "6",
   "dialect": "sqlite",
   "tables": {
@@ -14,8 +14,8 @@
           "notNull": true,
           "autoincrement": true
         },
-        "text": {
-          "name": "text",
+        "name": {
+          "name": "name",
           "type": "text",
           "primaryKey": false,
           "notNull": true,
@@ -45,15 +45,15 @@
           "notNull": true,
           "autoincrement": false
         },
-        "latinName": {
-          "name": "latinName",
+        "latin_name": {
+          "name": "latin_name",
           "type": "text",
           "primaryKey": false,
           "notNull": true,
           "autoincrement": false
         },
-        "familyId": {
-          "name": "familyId",
+        "family_id": {
+          "name": "family_id",
           "type": "integer",
           "primaryKey": false,
           "notNull": true,
@@ -62,11 +62,11 @@
       },
       "indexes": {},
       "foreignKeys": {
-        "species_familyId_families_id_fk": {
-          "name": "species_familyId_families_id_fk",
+        "species_family_id_families_id_fk": {
+          "name": "species_family_id_families_id_fk",
           "tableFrom": "species",
           "columnsFrom": [
-            "familyId"
+            "family_id"
           ],
           "tableTo": "families",
           "columnsTo": [
