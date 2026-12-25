@@ -3,7 +3,7 @@
 	import SubBar from './SubBar.svelte';
 </script>
 
-<header class="text-5 sticky top-0 z-10">
+<header class="sticky top-0 z-10">
 	<TopBar />
 	<SubBar />
 </header>

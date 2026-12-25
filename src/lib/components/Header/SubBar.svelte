@@ -1,6 +1,6 @@
 <script lang="ts">
 </script>
 
-<div class="bg-2">
+<div class="bg-surface">
 	<h1>SubBar</h1>
 </div>

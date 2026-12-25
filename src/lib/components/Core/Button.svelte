@@ -3,7 +3,7 @@
 
 	const variants = {
 		primary: 'bg-accent text-on-accent rounded px-4 py-2',
-		secondary: 'bg-surface text-text rounded px-4 py-2 outline outline-line'
+		secondary: 'bg-surface text-text rounded px-4 py-2 border border-line'
 	};
 
 	type Props = Omit<HTMLButtonAttributes, 'class'> & {

@@ -5,34 +5,23 @@
 	import { page } from '$app/state';
 
 	const links = [
-		{
-			href: resolve('/stats/catches'),
-			section: '/stats/catches',
-			label: 'Catches'
-		},
-		{
-			href: resolve('/stats/spots'),
-			section: '/stats/spots',
-			label: 'Spots'
-		},
-		{ href: resolve('/groups'), section: '/groups', label: 'Groups' }
-	];
+		{ route: '/stats/catches', label: 'Catches' },
+		{ route: '/stats/spots', label: 'Spots' },
+		{ route: '/groups', label: 'Groups' }
+	] as const;
 </script>
 
-<div
-	class="mx-auto flex max-w-screen items-center gap-8 bg-surface px-4 py-3
-		text-text"
->
+<div class="flex items-center gap-8 bg-surface px-4 py-3 text-text">
 	<a href={resolve('/')}>
 		<img src={logoDark} alt="HomePage" class="h-16 w-auto" />
 	</a>
 	<nav aria-label="Main">
 		<ul class="flex gap-6">
-			{#each links as { href, section, label } (href)}
+			{#each links as { route, label } (route)}
 				<li>
 					<a
-						{href}
-						aria-current={page.route.id?.startsWith(section) || undefined}
+						href={resolve(route)}
+						aria-current={page.route.id?.startsWith(route) || undefined}
 						class="border-b-2 border-transparent py-1 text-muted
 							transition-colors hover:text-text aria-[current]:border-accent
 							aria-[current]:text-text"
