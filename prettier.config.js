@@ -3,8 +3,13 @@ const config = {
 	useTabs: true,
 	singleQuote: true,
 	trailingComma: 'none',
-	printWidth: 100,
-	plugins: ['prettier-plugin-svelte', 'prettier-plugin-tailwindcss'],
+	printWidth: 80,
+	plugins: [
+		'prettier-plugin-svelte',
+		'prettier-plugin-tailwindcss',
+		'prettier-plugin-classnames',
+		'prettier-plugin-merge'
+	],
 	overrides: [{ files: '*.svelte', options: { parser: 'svelte' } }],
 	tailwindStylesheet: './src/routes/layout.css'
 };
