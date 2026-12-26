@@ -6,8 +6,12 @@ import { baits } from './baits';
 
 export const catches = sqliteTable('catches', {
 	id: integer('id').primaryKey({ autoIncrement: true }),
-	userId: integer('user_id').notNull().references(() => users.id),
-	speciesId: integer('species_id').notNull().references(() => species.id),
+	userId: integer('user_id')
+		.notNull()
+		.references(() => users.id),
+	speciesId: integer('species_id')
+		.notNull()
+		.references(() => species.id),
 	spotId: integer('spot_id').references(() => spots.id),
 	baitId: integer('bait_id').references(() => baits.id),
 	released: integer('released', { mode: 'boolean' }).notNull(),
