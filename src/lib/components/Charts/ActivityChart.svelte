@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { buildWeeks, type DayCount } from './activity.ts';
+	import { buildWeeks, type DayCount } from '../../utils/activity.ts';
 
 	type Props = { label: string; data: DayCount[] };
 
