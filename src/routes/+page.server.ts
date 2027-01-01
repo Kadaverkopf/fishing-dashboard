@@ -1,4 +1,4 @@
-import type { DayCount } from '#lib/components/Charts/activity.ts';
+import type { DayCount } from '#lib/utils/activity.ts';
 import type { PageServerLoad } from './$types';
 
 // TODO: replace with the catches query once the schema from #10 is merged

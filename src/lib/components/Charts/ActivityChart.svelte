@@ -42,7 +42,7 @@
 	</div>
 	<div class="flex flex-row-reverse overflow-x-auto">
 		<svg
-			viewBox="0 0 {LEFT + weeks.length * STEP} {TOP + 7 * STEP}"
+			viewBox="0 0 {LEFT + weeks.length * STEP + 10} {TOP + 7 * STEP}"
 			class="w-full min-w-180 shrink-0"
 			role="img"
 			aria-label="{label}: {total} in the last year"

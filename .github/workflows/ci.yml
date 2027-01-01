@@ -17,11 +17,17 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - run: npm ci --ignore-scripts
-      - run: npm run check
-      - run: npm run build
-      - run: npm run db:migrate
-      - name: Fehlt eine Migration?
+      - name: Run clean install
+        run: npm ci --ignore-scripts
+      - name: Run check
+        run: npm run check
+      - name: Run tests
+        run: npm run test
+      - name: Run build
+        run: npm run build
+      - name: Migrate DB
+        run: npm run db:migrate
+      - name: Check for missing migrations
         run: |
           npm run db:generate
           test -z "$(git status --porcelain drizzle)"
